@@ -1,4 +1,6 @@
-# IBI Automation Dashboard v6.33
+# IBI Automation Dashboard v6.35
+
+**v6.35** — IBI Calendar card added to Public Apps (Tamil and Indian calendar 1900–2125, important days of every religion, panchangam, six languages); 84 tools.
 
 **v6.33** — IBI CCTV Camera card added to Local Tools (warehouse live view, zoom, pan/tilt, 7-day playback; laptop server, CEO PIN); 82 tools.
 
